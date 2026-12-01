@@ -8,18 +8,18 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.3.7",
-    "base": "1.1.3",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.3.7/code-1.1.3.7.zip",
-    "sha256": "d27f265285edf810661727984617809791d35fbce37697c622bad3a680a5dee6",
-    "signature": "NuZvG38oNq4YcP/dspR7orjrTQXuYyyDrgkrjO/f/ZF7xtxgeawlKprMEOaejyNte83rYZB4cDFnP9KCxFRxBw==",
-    "notes": "אימות המייל חובה: מקלידים קוד בן 6 ספרות שנשלח למייל. אפשר להחליף כתובת שגויה."
+    "version": "1.1.5.1",
+    "base": "1.1.5",
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.1/code-1.1.5.1.zip",
+    "sha256": "4120700cd101c465c14353e8aafa1ddf82069a430dd0d44a324defd8f74805ad",
+    "signature": "Ot1vuv1X/j+IblW5LODRQopQ4sq5zqNzlWcuC65e/KYXejCcYI8TdEpPONALTdEljiQKkK5HUG2gGsRiv65iDA==",
+    "notes": "עריכה ומחיקה של הודעות, ציטוט ושיתוף שיר, מקליד, קודים אוטומטיים, ותיקונים"
   },
   "ui": {
-    "version": "1.1.3.7",
-    "min_app": "1.1.3",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.3.7/ui-1.1.3.7.zip",
-    "sha256": "7d890782395edf532aaec47e356391c96f9201e01135f69be46c3af09335a6a3",
-    "signature": "t3Z5vuaw6aRemupgyIciNU7H3Dxx0RnWLTHEWbrPFT9YjG/mA/RrSrv6kfM1q9Zh6z+ZejrX4Msx6H1aWs5qDQ=="
+    "version": "1.1.5.1",
+    "min_app": "1.1.5",
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.1/ui-1.1.5.1.zip",
+    "sha256": "6294b0a7618ee10cc8e4c3c37e4c7e252d1cbb9689f4a0e98f9b3e3dc3897961",
+    "signature": "jxdUy+KkbF2h0jJ2l7DPnujye35pcvI8uQYFxZLEUOAI/qv9QtIdxLT2Gv80XTBjBG5mWIUYA13N0Kgr0TAhBQ=="
   }
 }
