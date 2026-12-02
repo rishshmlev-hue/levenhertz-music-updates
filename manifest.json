@@ -16,10 +16,10 @@
     "notes": "צילומי מסך ותמונות, 3GP מנגן בתוכנה, כונני שירים, ספרייה ציבורית, חיזוק מול אימות רובוט, סינון מדויק יותר בערוצים ותיקונים"
   },
   "ui": {
-    "version": "1.1.5.3",
+    "version": "1.1.5.4",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.3/ui-1.1.5.3.zip",
-    "sha256": "d810aa027f60122c73fbc536160c5fe0b5566a6439deff793448ea61ed7f0666",
-    "signature": "iWuNlMyA+HDS55POj6e1EZJ9BRlzGTLWJQelSZPWfdynVGl3YZnc3zvFqObX5NbX+kG+fL3KhtUcD7RFkfFGCQ=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.4/ui-1.1.5.4.zip",
+    "sha256": "0d35da10743cbfccf3c95ebfd59e8610d8e283ac567c388cf684e6aa1be73eec",
+    "signature": "2/pCP4aKpQrBQzU6E2xGx+4UQDvXwlMupIKkLP7cU13XQf3pwuJVADNeYqPhs4C59QFVX2YFbmyIXFf96H0nDQ=="
   }
 }
