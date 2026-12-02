@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.5",
+    "version": "1.1.5.6",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.5/code-1.1.5.5.zip",
-    "sha256": "4e88ac074c4ffbbfc9fa2ac87f2a1eca7eca7bcea767bfe60bf52b00f54a962e",
-    "signature": "aE89pvBgJnfSbXFQbuuvRJqFYuaT+Rh67UyjkPigTZQBn9HaZk4j2jJ218LuMhLlbsKKW1nDM+A1kCT9G/b5CA==",
-    "notes": "תמונות שממלאות את כל המסגרת בלי שוליים מטושטשים, גם לתמונות שכבר נשמרו"
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.6/code-1.1.5.6.zip",
+    "sha256": "0f3628344bd3fcda71211d5dbf4b3d264a04c38294f90fbb676e998384afc7d7",
+    "signature": "+8F9AyYfkjO97gntv4ohAa6gqy1KDTVRYVwUhpUuuciKvIOawmZt+4+xoTpUh1ioyqxmMSbvbIzW9sPT1E1rBQ==",
+    "notes": "התאמה מדויקת יותר בין עברית לתעתיק אנגלי (כתיב אשכנזי), ותיקיית זמר אחת לאותו זמר בעברית ובאנגלית"
   },
   "ui": {
     "version": "1.1.5.4",
