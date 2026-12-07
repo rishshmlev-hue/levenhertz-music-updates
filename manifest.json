@@ -8,18 +8,18 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.6",
+    "version": "1.1.5.7",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.6/code-1.1.5.6.zip",
-    "sha256": "0f3628344bd3fcda71211d5dbf4b3d264a04c38294f90fbb676e998384afc7d7",
-    "signature": "+8F9AyYfkjO97gntv4ohAa6gqy1KDTVRYVwUhpUuuciKvIOawmZt+4+xoTpUh1ioyqxmMSbvbIzW9sPT1E1rBQ==",
-    "notes": "התאמה מדויקת יותר בין עברית לתעתיק אנגלי (כתיב אשכנזי), ותיקיית זמר אחת לאותו זמר בעברית ובאנגלית"
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.7/code-1.1.5.7.zip",
+    "sha256": "04355e9faa61453a633f9cce4bcd12cc9988db37309593506b6ff735c892a31e",
+    "signature": "Irvi9DetRKoTcsg8TbIN1hlhJ9f3gkQq+sH8ekMUYa16m7GjYFVy5opCx/e3IIUTKtcZTU1dznhUyzDpdfFQDQ==",
+    "notes": "פחות חסימות של יוטיוב, תיקון חגים וכניסת שבת, שירים כפולים בטוח יותר, ותיקונים נוספים."
   },
   "ui": {
-    "version": "1.1.5.4",
+    "version": "1.1.5.5",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.4/ui-1.1.5.4.zip",
-    "sha256": "0d35da10743cbfccf3c95ebfd59e8610d8e283ac567c388cf684e6aa1be73eec",
-    "signature": "2/pCP4aKpQrBQzU6E2xGx+4UQDvXwlMupIKkLP7cU13XQf3pwuJVADNeYqPhs4C59QFVX2YFbmyIXFf96H0nDQ=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.5/ui-1.1.5.5.zip",
+    "sha256": "c6b44c00fc51915e7d635ee80ca3a0084e1b080088e4fde0998e27bce678ca48",
+    "signature": "xecGxLOi4Qjhas0+hFv8su4jo8nxxqycgPlFrfxOE2Hdkmt3WLJkstnFwtAReRRVplOEPOslwDEFlopGPSVVBQ=="
   }
 }
