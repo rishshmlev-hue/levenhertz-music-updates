@@ -8,18 +8,18 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.8",
+    "version": "1.1.5.9",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.8/code-1.1.5.8.zip",
-    "sha256": "012a16ecfd5f9a760cb69ec15191599f15a95c7b5f980d83d9c4f6597fb20381",
-    "signature": "dhMawjvO7ppKTevOflh01QYYLK+Er0TxiGPosIRUDeh92Cr3/O8+QYp6UqY9uCRA+UqslY3XHMp/pQW3ZSD5Cw==",
-    "notes": "חלון עם השירים שירדו לבד, תיקונים בתור ההורדות, בספרייה, במילים ובשחזור גיבוי."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.9/code-1.1.5.9.zip",
+    "sha256": "08e5763b8ed74311070862c540c396156941a30f27289fcb635fe8b728b85005",
+    "signature": "UZ2/BVAx4AXTHuSf7isaMSGnQn7MP4txIMOWKlEUzCsWq+JFOskyo5arizUCs8edEteBwuoC/llm3ov4TmzYCA==",
+    "notes": "חיפוש פתוח, הצגת מה שמוסתר, כפתורי שמע ווידאו, ותיקונים."
   },
   "ui": {
-    "version": "1.1.5.6",
+    "version": "1.1.5.7",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.6/ui-1.1.5.6.zip",
-    "sha256": "4fac8a243fd20feb5ae31882e543818347bc90ae2ec2795c7cd01bbf5e519eaf",
-    "signature": "5bbA82aT6a5FddGRw2T4GuZHIb8u64FEt9Kt8fu/l2368/X9AaIoNm8hq2mIdyR23KDGQKQ+wjQoKl+2TI9PDQ=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.7/ui-1.1.5.7.zip",
+    "sha256": "479dcf830ac2b084eca9cea6bd5611fa45ee97cb39ebc12d4ddfb435f22e53ca",
+    "signature": "GVo49bs5NqHNKWTlvwV8Amf2Uiqpoz84vGV9xPX+QmhgpwFucGvIxU50j8RGHZZOWb4o5ZMK5zYfXVUt2E9BCA=="
   }
 }
