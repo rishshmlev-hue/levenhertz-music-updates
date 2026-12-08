@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.9",
+    "version": "1.1.5.10",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.9/code-1.1.5.9.zip",
-    "sha256": "08e5763b8ed74311070862c540c396156941a30f27289fcb635fe8b728b85005",
-    "signature": "UZ2/BVAx4AXTHuSf7isaMSGnQn7MP4txIMOWKlEUzCsWq+JFOskyo5arizUCs8edEteBwuoC/llm3ov4TmzYCA==",
-    "notes": "חיפוש פתוח, הצגת מה שמוסתר, כפתורי שמע ווידאו, ותיקונים."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.10/code-1.1.5.10.zip",
+    "sha256": "34d849563d80587eee6b3afe6008048fc6a50acae095d7f0b144eab3a434b3cb",
+    "signature": "USboP/8voa8bhNVv1E61B4sTJ2+luZlMiGJBd7NFHqog1XA8mfhFGda9Yxgfm2t4I42bKJbC1sqrUMIryJgvBQ==",
+    "notes": "מסנן תוכן חכם שלא חוסם סתם, וזיהוי מדויק יותר של קאברים והופעות."
   },
   "ui": {
     "version": "1.1.5.7",
