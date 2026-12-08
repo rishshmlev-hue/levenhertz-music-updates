@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.11",
+    "version": "1.1.5.12",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.11/code-1.1.5.11.zip",
-    "sha256": "68b741072c2c042a85fe30ec0b00f1d83c42130d075f472c20302ac03662ba55",
-    "signature": "YMz1sID3Z3rUSqyVfb01qws6KtygHqJ7zedYuczIncggn7LXibkt9iHrpy5qf8HzEEl7yDDDnV/ZzO/3I4sMCg==",
-    "notes": "מנועים חכמים: ערוצי זמרים, מילים מהתיאור, תזמון"
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.12/code-1.1.5.12.zip",
+    "sha256": "b7ac82c2b415053ab27f2344feb989266178340bc6467e1ab504b64b44692100",
+    "signature": "ezYojlg+S5kFObYtjXGjYC0DnWxJ54NUZi/Kbus4uiSSYM+fby6UfB97sn8HglpegWBbPGOLJG3oGigThbKrBw==",
+    "notes": "שיפור תזמון המילים, בדיקת מילים שנמצאו, וזיהוי תמונה ריקה"
   },
   "ui": {
     "version": "1.1.5.8",
