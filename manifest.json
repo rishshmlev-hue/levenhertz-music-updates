@@ -16,10 +16,10 @@
     "notes": "תוצאות חיפוש מסודרות חכם יותר, ובחירת תמונה טובה יותר"
   },
   "ui": {
-    "version": "1.1.5.8",
+    "version": "1.1.5.9",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.8/ui-1.1.5.8.zip",
-    "sha256": "b4dd67224294be6d9b883df1004d3989f2c920de3a5d34df325e3e691f190bd8",
-    "signature": "xGpvNQ9rS0ejy280RxBA8eLc0bo9Dd5f48KFJ1QMiTy3p6GOeJA42jtOvSc27bz9pf9nox/7VC/s13L+fR3ECA=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.9/ui-1.1.5.9.zip",
+    "sha256": "e815035564dcfdc5ae6cc68515972d8353f976c784ad864d1256b1be3d91aaac",
+    "signature": "oJTrt4O1pJKb1mkWJkLqytONQ8TTPvVVfoZnmnrLai9T+vI6f1WIr0tJHZzkg43mIwJ1DeNYj/urM3ztxqz/Cg=="
   }
 }
