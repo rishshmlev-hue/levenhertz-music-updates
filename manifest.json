@@ -16,10 +16,10 @@
     "notes": "תמונות ברוחב מלא גם בקבצי השירים, היסטוריה מסודרת עם שמות עדכניים ושורות קטנות, האזנה וצפייה מהירות יותר (הכנה מראש של הכתובת), ניקוי שם הזמר משם השיר, ונעילה רק כשהיא פועלת"
   },
   "ui": {
-    "version": "1.1.5.10",
+    "version": "1.1.5.11",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.10/ui-1.1.5.10.zip",
-    "sha256": "cb644a87b7849858c77cd90e1020c5e053137a1e490af7191bc8ebf0cdd9ae7b",
-    "signature": "ldh7e7l/OjmA7UBu2ljKzwmBr0gIuaV0Sw+fLzJnA8ssivYGj/vppaYpl8DwkuKc/gk7UGjxJQAJ6s+UlWPuDg=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.11/ui-1.1.5.11.zip",
+    "sha256": "bae5102314b4ee9de42d90bbf1d27e27148f8a4a94d80afb353874fd8f34c970",
+    "signature": "0/8ja214XWbHRU9L5AcTBpBjwCCMr/qriQ70YTfpjdaKBabRHvP2YoS/QvkTU9lyBSsm9ZSvng2FO3lBTcEtDQ=="
   }
 }
