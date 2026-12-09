@@ -16,10 +16,10 @@
     "notes": "פרטים בכל שיר בספרייה, חלון חכם לשירים שכבר קיימים, ניגון מעורב מלא, כונן שירים, בלוטוס, מנהל מהיר יותר ותמונות רחבות מחדש."
   },
   "ui": {
-    "version": "1.1.5.12",
+    "version": "1.1.5.13",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.12/ui-1.1.5.12.zip",
-    "sha256": "91d6eddf676a43b8a790f30ca75c774fc26770cf7d7ec4e4cb8b81e160fd66ce",
-    "signature": "yv6Lnq/LhzM1wwGkRYzKtmWhx65xpHl5ffFtAIrZfbgdxSp5dqRB9FjejbZKJ7IlS8WBg5YzZQ+w2X8eqKJXAA=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.13/ui-1.1.5.13.zip",
+    "sha256": "672fc500a7de898f1ab2befb96b5df04bea3b69bb887c445aae3189292ed9092",
+    "signature": "LSYXEIosqoQbXqoJWBH7g/MWuh1caorGBOU/RQDkibsc8m1qGAMVjN7w/ymGKhj9IxAJu829zSxOmXT3Ljw3DQ=="
   }
 }
