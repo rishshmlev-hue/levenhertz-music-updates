@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.20",
+    "version": "1.1.5.21",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.20/code-1.1.5.20.zip",
-    "sha256": "52cb3d1d3b68323017ce25bfb716d2d1fe790efe49956b87de0aa1673c243338",
-    "signature": "/G9D51S/pdSZUeFPTVKctDrFb+U/atVB1veJQCXwjINPleDVC7yjvaeaEVAc7B5XSSHNg+jF6r9q5Pb5cX+2CQ==",
-    "notes": "עדכון שקט שאי אפשר לכבות, וחיפוש כמה שירים בדף החיפוש."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.21/code-1.1.5.21.zip",
+    "sha256": "b72256deafe0b904231ca3be9d3355632ca1a3b0a99e31e5bbab9a0c543a94d7",
+    "signature": "CXnKIlwUR9agg0YH6FHZrOl/dZvHvErweWIy9HXcahMnX/78pmQHHd9clZrwRR5TdtxNVZr/ZfN9UFBMeRyoCQ==",
+    "notes": "כפתור הורדת כל הערוץ: בוחרים סוגים (שירים, קאברים, הופעות ועוד) וההורדה מתעדכנת מיד."
   },
   "ui": {
     "version": "1.1.5.14",
