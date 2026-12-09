@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.14",
+    "version": "1.1.5.15",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.14/code-1.1.5.14.zip",
-    "sha256": "1ad0fe3bb2b2b0207acd5d84c0177e86cd1d9ccc8ed38d26ea6cc83f0224d0ae",
-    "signature": "fnA17HXXVcK2ByA+3bqBWRc+FVAKRhKaXrliNQrtaJfs7EyHdRles+EA1WMO36sG10wRaA/0gnv86wwH9dv6Cw==",
-    "notes": "סדר חיפוש מתוקן, פחות חסימות שווא, זיהוי הופעות, תמונות שלמות, מילים ושמות מדויקים יותר, ומעבר חד-פעמי על השירים שכבר יש."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.15/code-1.1.5.15.zip",
+    "sha256": "6113f5dcdb9a71a26352419c7dd62f4e7ee4b5973e92efb00e756f0d82cb0dc1",
+    "signature": "TOFqae3EPT+/PWfDxCcrLJh/CP9OkLi5Ag9t3h6W6B2OpwjKfw5smZ3mX++3uUtn5sctfmGMgNk+nOTajovgDw==",
+    "notes": "התמונות ממלאות שוב את כל המסגרת, גם תמונות שנשמרו עם שוליים מטושטשים."
   },
   "ui": {
     "version": "1.1.5.9",
