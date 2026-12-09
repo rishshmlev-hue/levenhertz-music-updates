@@ -16,10 +16,10 @@
     "notes": "כפתור הורדת כל הערוץ: בוחרים סוגים (שירים, קאברים, הופעות ועוד) וההורדה מתעדכנת מיד."
   },
   "ui": {
-    "version": "1.1.5.14",
+    "version": "1.1.5.15",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.14/ui-1.1.5.14.zip",
-    "sha256": "4b28e07b07d1750a345c6886b6b7116e70003c55581045a2f1ee20dd9bc2e050",
-    "signature": "75iZISjEhNm4ptoXIs5MZGFKyjqbl86FGmXd+ObdPKkqpdzBLrTomJpNGwCfCrsanfC3E+9lLn3XduKlK+oJDw=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.15/ui-1.1.5.15.zip",
+    "sha256": "f754bc909bc2cb85c570a5a694284a048781b93f40bb7f220066f23b87af2086",
+    "signature": "zCnEKRhvsh/7wBqaohrnNITXbHDGwThW3W/YE4uT3oxNgg7F02OCUAb06ETAkYKLXb9G0m+Lg4lvGKPHD4uCDg=="
   }
 }
