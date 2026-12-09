@@ -16,10 +16,10 @@
     "notes": "כל התמונות באותו גודל וממלאות את המסגרת (בלי פסים, בלי חיתוך), זיהוי חכם יותר של זמר ושם שיר, בדיקה חכמה של המילים לפי הכתוביות, ובחירת תמונה טובה יותר"
   },
   "ui": {
-    "version": "1.1.5.11",
+    "version": "1.1.5.12",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.11/ui-1.1.5.11.zip",
-    "sha256": "bae5102314b4ee9de42d90bbf1d27e27148f8a4a94d80afb353874fd8f34c970",
-    "signature": "0/8ja214XWbHRU9L5AcTBpBjwCCMr/qriQ70YTfpjdaKBabRHvP2YoS/QvkTU9lyBSsm9ZSvng2FO3lBTcEtDQ=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.12/ui-1.1.5.12.zip",
+    "sha256": "91d6eddf676a43b8a790f30ca75c774fc26770cf7d7ec4e4cb8b81e160fd66ce",
+    "signature": "yv6Lnq/LhzM1wwGkRYzKtmWhx65xpHl5ffFtAIrZfbgdxSp5dqRB9FjejbZKJ7IlS8WBg5YzZQ+w2X8eqKJXAA=="
   }
 }
