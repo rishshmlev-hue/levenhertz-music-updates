@@ -16,10 +16,10 @@
     "notes": "עדכון שקט שאי אפשר לכבות, וחיפוש כמה שירים בדף החיפוש."
   },
   "ui": {
-    "version": "1.1.5.13",
+    "version": "1.1.5.14",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.13/ui-1.1.5.13.zip",
-    "sha256": "672fc500a7de898f1ab2befb96b5df04bea3b69bb887c445aae3189292ed9092",
-    "signature": "LSYXEIosqoQbXqoJWBH7g/MWuh1caorGBOU/RQDkibsc8m1qGAMVjN7w/ymGKhj9IxAJu829zSxOmXT3Ljw3DQ=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.14/ui-1.1.5.14.zip",
+    "sha256": "4b28e07b07d1750a345c6886b6b7116e70003c55581045a2f1ee20dd9bc2e050",
+    "signature": "75iZISjEhNm4ptoXIs5MZGFKyjqbl86FGmXd+ObdPKkqpdzBLrTomJpNGwCfCrsanfC3E+9lLn3XduKlK+oJDw=="
   }
 }
