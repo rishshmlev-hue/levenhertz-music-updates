@@ -16,10 +16,10 @@
     "notes": "צפייה בסרטון לפני הורדה עובדת מעותק זמני במחשב; תמונות השירים שלמות ומוקטנות בלי חיתוך ומיובאות מחדש; שורות פרסומת יוצאות ממילים; מסנן התוכן תופס גם מילה הפוכה"
   },
   "ui": {
-    "version": "1.1.5.9",
+    "version": "1.1.5.10",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.9/ui-1.1.5.9.zip",
-    "sha256": "e815035564dcfdc5ae6cc68515972d8353f976c784ad864d1256b1be3d91aaac",
-    "signature": "oJTrt4O1pJKb1mkWJkLqytONQ8TTPvVVfoZnmnrLai9T+vI6f1WIr0tJHZzkg43mIwJ1DeNYj/urM3ztxqz/Cg=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.10/ui-1.1.5.10.zip",
+    "sha256": "cb644a87b7849858c77cd90e1020c5e053137a1e490af7191bc8ebf0cdd9ae7b",
+    "signature": "ldh7e7l/OjmA7UBu2ljKzwmBr0gIuaV0Sw+fLzJnA8ssivYGj/vppaYpl8DwkuKc/gk7UGjxJQAJ6s+UlWPuDg=="
   }
 }
