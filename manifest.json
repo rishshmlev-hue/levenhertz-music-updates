@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.25",
+    "version": "1.1.5.26",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.25/code-1.1.5.25.zip",
-    "sha256": "8ad8cf661b456baca16081a025ac3fba7d03b7c6fb7040b97d29c59091fbd1ef",
-    "signature": "MQS+gGM6bT/lIthUEBw2KPxMVhmWm1QOvtMDG6IbswSa+NoeFZhGUb5IiN5DFIdaQ/WNo5ULiBX2mZrHuOapAw==",
-    "notes": "תיקון: העדכון הקודם נכשל כי מודול של פייתון לא היה ארוז בתוכנה. עכשיו הכול עובד: הספרייה לפי סוג, סידור תיקיות טוב יותר, וניסיון חוזר להורדות מבוטלות."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.26/code-1.1.5.26.zip",
+    "sha256": "357420cfe9695f35f19a1c623658b0a3476bdc9d20f3e808ed448a1725ec7603",
+    "signature": "lH0s/odDptgPZhgfLtpDoZDPUIDS29rmoTGelQwvdrkP2/FvGk1IH13UmQE2NhZyqxVUn5LANkKJ3FvpoaaNDg==",
+    "notes": "תיקון זיהוי הופעות: התוכנה מביאה ברקע מיוטיוב את הכותרת המלאה, התיאור והתגיות של השירים, כך שהופעות שאין בשמן המילה הופעה יזוהו ב'הספרייה לפי סוג'. אין מחיקה אוטומטית."
   },
   "ui": {
     "version": "1.1.5.19",
