@@ -16,10 +16,10 @@
     "notes": "עדכון קטן ושקט: אפשר להחזיר הורדות שבוטלו בלחיצה, חלון הורדת כל הערוץ מבטל רק מה שהוא הכניס, ושירים שנכשלו מחוסר מקום חוזרים לבד. אין צורך להתקין."
   },
   "ui": {
-    "version": "1.1.5.16",
+    "version": "1.1.5.17",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.16/ui-1.1.5.16.zip",
-    "sha256": "c807abeff48c37d01307d6cafcd6b43f2f51378bce465c3bfcd042c27fdcfb2e",
-    "signature": "BaTdzNY63Z3ITlZ7jpqXitTGb2KdLBk1aq0mMxiOHdeL/8raLBoEpFRFMf4Y6IPt+sAU6leMIUfMkGAHm9GoCg=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.17/ui-1.1.5.17.zip",
+    "sha256": "70666c6d92792bca565720cf304a1f13ee303373e100bfda03a4e7ed6e327f3b",
+    "signature": "rWMU5Xz480+0PVVVAbZSmOqL2KLz5Og7O0v1tv1IGqQWlV+7A/fLyiNP/jMiaAukN9o2Rs6Z1puBVhNnDBJ8DQ=="
   }
 }
