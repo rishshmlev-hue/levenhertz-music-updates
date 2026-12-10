@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.22",
+    "version": "1.1.5.23",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.22/code-1.1.5.22.zip",
-    "sha256": "a5401aab41fce40081e4363c657f68860c9b30b83d6a465ec9472289ed3f1ab0",
-    "signature": "T8oNR4zywhucfbNRkrJWzFHcVtbDxwyRlNZXWlV9qhVAc9CpL5SN47VbrIuhNisjM7Q80YrDozHtTBzC007ZDQ==",
-    "notes": "סנכרון חכם לכונן שירים: בלי העתקות מיותרות והוצאת כפילויות. בלוטוס מתוך התוכנה. הורדת כל הערוץ עם תמונה והשמעה."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.23/code-1.1.5.23.zip",
+    "sha256": "4d60f7db7fb169ef3271283eddc33993ab514048cc838c58814d5a2a29a8ca0a",
+    "signature": "CGii8/yZ5L1KNvvk9Xv+Gn127ntYvTaLHHaxDwPrgvV+6Y6l98GmGOrgtH3btJvy9MHN6yE9Qq20rfd6/8DEBw==",
+    "notes": "עדכון קטן ושקט: אפשר להחזיר הורדות שבוטלו בלחיצה, חלון הורדת כל הערוץ מבטל רק מה שהוא הכניס, ושירים שנכשלו מחוסר מקום חוזרים לבד. אין צורך להתקין."
   },
   "ui": {
     "version": "1.1.5.16",
