@@ -16,10 +16,10 @@
     "notes": "עדכון קטן ושקט: סידור תיקיות מדויק יותר עם בחירה וביטול, הספרייה לפי סוג, זיהוי טוב יותר של הופעות, ותור הורדות שעוצר כשנגמר המקום בדיסק. אין צורך להתקין."
   },
   "ui": {
-    "version": "1.1.5.17",
+    "version": "1.1.5.18",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.17/ui-1.1.5.17.zip",
-    "sha256": "70666c6d92792bca565720cf304a1f13ee303373e100bfda03a4e7ed6e327f3b",
-    "signature": "rWMU5Xz480+0PVVVAbZSmOqL2KLz5Og7O0v1tv1IGqQWlV+7A/fLyiNP/jMiaAukN9o2Rs6Z1puBVhNnDBJ8DQ=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.18/ui-1.1.5.18.zip",
+    "sha256": "5db41bac801a45281a0e7b1178b110ea14f0ce14a9d57a7f72bcfaf3423b46ac",
+    "signature": "RpZzbbgu7SzJHhdStKIka5/+16qGeCd0yE/yQOGVCZg9xQywjwKvBNoyalMycVl4N/N/3evs61tscMpWFe4ZAQ=="
   }
 }
