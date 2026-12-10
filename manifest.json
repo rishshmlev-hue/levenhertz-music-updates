@@ -16,10 +16,10 @@
     "notes": "סנכרון חכם לכונן שירים: בלי העתקות מיותרות והוצאת כפילויות. בלוטוס מתוך התוכנה. הורדת כל הערוץ עם תמונה והשמעה."
   },
   "ui": {
-    "version": "1.1.5.15",
+    "version": "1.1.5.16",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.15/ui-1.1.5.15.zip",
-    "sha256": "f754bc909bc2cb85c570a5a694284a048781b93f40bb7f220066f23b87af2086",
-    "signature": "zCnEKRhvsh/7wBqaohrnNITXbHDGwThW3W/YE4uT3oxNgg7F02OCUAb06ETAkYKLXb9G0m+Lg4lvGKPHD4uCDg=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.16/ui-1.1.5.16.zip",
+    "sha256": "c807abeff48c37d01307d6cafcd6b43f2f51378bce465c3bfcd042c27fdcfb2e",
+    "signature": "BaTdzNY63Z3ITlZ7jpqXitTGb2KdLBk1aq0mMxiOHdeL/8raLBoEpFRFMf4Y6IPt+sAU6leMIUfMkGAHm9GoCg=="
   }
 }
