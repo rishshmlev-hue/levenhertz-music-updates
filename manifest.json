@@ -16,10 +16,10 @@
     "notes": "תיקון: העדכון הקודם נכשל כי מודול של פייתון לא היה ארוז בתוכנה. עכשיו הכול עובד: הספרייה לפי סוג, סידור תיקיות טוב יותר, וניסיון חוזר להורדות מבוטלות."
   },
   "ui": {
-    "version": "1.1.5.18",
+    "version": "1.1.5.19",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.18/ui-1.1.5.18.zip",
-    "sha256": "5db41bac801a45281a0e7b1178b110ea14f0ce14a9d57a7f72bcfaf3423b46ac",
-    "signature": "RpZzbbgu7SzJHhdStKIka5/+16qGeCd0yE/yQOGVCZg9xQywjwKvBNoyalMycVl4N/N/3evs61tscMpWFe4ZAQ=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.19/ui-1.1.5.19.zip",
+    "sha256": "2de8396f97a4930df9d97958c3982f15b623a57beb9f6b162123876cbe57eed1",
+    "signature": "gqZE6D7lgOH3YDdDbmQ7rFN855M7o2itjgJkQ2kpZMBRTWWE8SPmRCdUvS8HuGVf6ADY5Mvy/UyTG8cVWI40Dw=="
   }
 }
