@@ -16,10 +16,10 @@
     "notes": "כל חשבון מקבל ספרייה ושירים משלו, ואפשר לעבור בין חשבונות בלחיצה (כפתור החלפה ליד השם)."
   },
   "ui": {
-    "version": "1.1.5.20",
+    "version": "1.1.5.21",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.20/ui-1.1.5.20.zip",
-    "sha256": "fe3a6cf8be6c304f70c54b9e6a6d46034d2395a8a9d0aa9910605dc9e9b50aa5",
-    "signature": "nlCPMKG8l+VEJr4ZyWbWRPvitubjHZG9Kg5Dz2/pbUOEDddjcBfG00kK1yUDYtFGyGdPzkIXnq9qFIoXtXowAg=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.21/ui-1.1.5.21.zip",
+    "sha256": "f3fd7eaf52d6c9e6ed83f698b3660e460bc5935c164219d39ac29b36cd3b80ca",
+    "signature": "O11aPUg4nOu03mvS40+5Lk10lFwk0Cn5/k3NN+aENYIhKxNsS3m/YItUsBveIBkpA1Zjj4tZR3H1Lj4x8O+FAw=="
   }
 }
