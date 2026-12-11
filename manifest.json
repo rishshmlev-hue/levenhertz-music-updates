@@ -16,10 +16,10 @@
     "notes": "תיקון זיהוי הופעות: התוכנה מביאה ברקע מיוטיוב את הכותרת המלאה, התיאור והתגיות של השירים, כך שהופעות שאין בשמן המילה הופעה יזוהו ב'הספרייה לפי סוג'. אין מחיקה אוטומטית."
   },
   "ui": {
-    "version": "1.1.5.19",
+    "version": "1.1.5.20",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.19/ui-1.1.5.19.zip",
-    "sha256": "2de8396f97a4930df9d97958c3982f15b623a57beb9f6b162123876cbe57eed1",
-    "signature": "gqZE6D7lgOH3YDdDbmQ7rFN855M7o2itjgJkQ2kpZMBRTWWE8SPmRCdUvS8HuGVf6ADY5Mvy/UyTG8cVWI40Dw=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.20/ui-1.1.5.20.zip",
+    "sha256": "fe3a6cf8be6c304f70c54b9e6a6d46034d2395a8a9d0aa9910605dc9e9b50aa5",
+    "signature": "nlCPMKG8l+VEJr4ZyWbWRPvitubjHZG9Kg5Dz2/pbUOEDddjcBfG00kK1yUDYtFGyGdPzkIXnq9qFIoXtXowAg=="
   }
 }
