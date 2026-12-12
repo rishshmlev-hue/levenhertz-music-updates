@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.31",
+    "version": "1.1.5.32",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.31/code-1.1.5.31.zip",
-    "sha256": "ff789a1fa5ef06fb20aa5640418de7c2a5bc4d86822903addb833259f74c689a",
-    "signature": "ohWOg+jW0pvJcUVg4IUmhHfLeIZgN2mnycF3Ev54FVcjq3Ot+s+AtpXbFGzdauZztrJzBGdlepngaFG4tN/PBA==",
-    "notes": "רשימות שמות ותודות כבר לא נשמרות כמילים של שיר, ומילים כאלה שכבר נשמרו מנוקות."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.32/code-1.1.5.32.zip",
+    "sha256": "e44189a107fbe07ad90230e182c1d85796b88a8676c848b1cc0cf8fad33b1390",
+    "signature": "g3vMAKHweFyfeNF28D2wL3+c5KClyT1v18UTgc22j2rIUtbyy6YjE91pS0yBYBacVagSreBIpGKV6DCblaYYDA==",
+    "notes": "בסנכרון כונן שירים: מה שחסר מועתק, ומה שנמחק בצד אחד נמחק גם בשני (אפשר להחזיר). לפני מחיקה ראשונה שואלים."
   },
   "ui": {
     "version": "1.1.5.24",
