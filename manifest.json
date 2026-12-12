@@ -16,10 +16,10 @@
     "notes": "דף הניהול והספרייה נפתחים מהר יותר. כרטיס איטי כבר לא מעכב את כל הדף."
   },
   "ui": {
-    "version": "1.1.5.22",
+    "version": "1.1.5.23",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.22/ui-1.1.5.22.zip",
-    "sha256": "da305db6c9229cf09f52a400bc5384ef563612e7d3546d66032ec154fdda0540",
-    "signature": "Xcsn6A6+0uC3niicSRojHEQ8lulYSaIkVAUHCCSphbWfhCQYznFkc1/Gh5EJ8OzvnCag7k1MlYLPVKcrRhctCA=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.23/ui-1.1.5.23.zip",
+    "sha256": "2880c08add4ca26a7dd95c018cb4812e3d2f5e87a032fe0d51c8edb94614b0b6",
+    "signature": "FmGB6dGlBq3uh/Kv8Q0gU7DlJdDNpjzfwDuBei0HTevEE0xYyYFYcf/l1d/OGiYakX1eH4FsadoIUurGzdNtDw=="
   }
 }
