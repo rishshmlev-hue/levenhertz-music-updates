@@ -16,10 +16,10 @@
     "notes": "רשימות שמות ותודות כבר לא נשמרות כמילים של שיר, ומילים כאלה שכבר נשמרו מנוקות."
   },
   "ui": {
-    "version": "1.1.5.23",
+    "version": "1.1.5.24",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.23/ui-1.1.5.23.zip",
-    "sha256": "2880c08add4ca26a7dd95c018cb4812e3d2f5e87a032fe0d51c8edb94614b0b6",
-    "signature": "FmGB6dGlBq3uh/Kv8Q0gU7DlJdDNpjzfwDuBei0HTevEE0xYyYFYcf/l1d/OGiYakX1eH4FsadoIUurGzdNtDw=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.24/ui-1.1.5.24.zip",
+    "sha256": "dc8ea85fd88045da29ba9a4e6f96b81ddbb3173d982b32a8abca20c9446b2aa5",
+    "signature": "B/2CIz8RNABkL1K+00Iuom4Dv/PfskCYDZywa4T5XwUBT1H5qxCpGrxrLmY7Ilp/5PmAU2WHQJQnoXLa6U+1DA=="
   }
 }
