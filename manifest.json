@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.29",
+    "version": "1.1.5.30",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.29/code-1.1.5.29.zip",
-    "sha256": "a2b247714d09343282f5d0b151ee49a96fccae76f750705ba56828e65b1ca90c",
-    "signature": "i/4Ce7am00F1CMQhyGNMhZYhXrhN1FdRzv2xRg9xgx2clActJuxiR8ak4q8BPGEMmGvuF617nlSNKu/gi6NnBA==",
-    "notes": "דף הניהול והספרייה נפתחים מהר יותר. כרטיס איטי כבר לא מעכב את כל הדף."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.30/code-1.1.5.30.zip",
+    "sha256": "7ee90455b91e0e7518776a987c4013b2cccb2eb3376a49b8f95ba4d0533b0fcb",
+    "signature": "ObLRgao0+ZynUp8yIqMf0YWQNgh7JVOLA2XbO7Pu3COQDfCXnf895Do+71oKfJYeRXLE+Bsny/B0IPGWUPoBCA==",
+    "notes": "תוויות סוג (הופעה, קאבר, רמיקס) ליד שירים בחיפוש, בערוץ, בהדבקה, בתור ובספרייה. זיהוי הופעות משופר. מילים גם לסרטונים ולשירים בעברית ששרים באנגלית."
   },
   "ui": {
     "version": "1.1.5.23",
