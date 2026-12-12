@@ -16,10 +16,10 @@
     "notes": "הורדה במצב אוטומטי (תמונה עומדת MP3, סרטון עם תנועה MP4), המרת סרטונים בספרייה, שמירת מה שהשארת, וזיהוי הופעות מהיר יותר."
   },
   "ui": {
-    "version": "1.1.5.21",
+    "version": "1.1.5.22",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.21/ui-1.1.5.21.zip",
-    "sha256": "f3fd7eaf52d6c9e6ed83f698b3660e460bc5935c164219d39ac29b36cd3b80ca",
-    "signature": "O11aPUg4nOu03mvS40+5Lk10lFwk0Cn5/k3NN+aENYIhKxNsS3m/YItUsBveIBkpA1Zjj4tZR3H1Lj4x8O+FAw=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.22/ui-1.1.5.22.zip",
+    "sha256": "da305db6c9229cf09f52a400bc5384ef563612e7d3546d66032ec154fdda0540",
+    "signature": "Xcsn6A6+0uC3niicSRojHEQ8lulYSaIkVAUHCCSphbWfhCQYznFkc1/Gh5EJ8OzvnCag7k1MlYLPVKcrRhctCA=="
   }
 }
