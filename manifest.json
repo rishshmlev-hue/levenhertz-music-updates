@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.32",
+    "version": "1.1.5.33",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.32/code-1.1.5.32.zip",
-    "sha256": "e44189a107fbe07ad90230e182c1d85796b88a8676c848b1cc0cf8fad33b1390",
-    "signature": "g3vMAKHweFyfeNF28D2wL3+c5KClyT1v18UTgc22j2rIUtbyy6YjE91pS0yBYBacVagSreBIpGKV6DCblaYYDA==",
-    "notes": "בסנכרון כונן שירים: מה שחסר מועתק, ומה שנמחק בצד אחד נמחק גם בשני (אפשר להחזיר). לפני מחיקה ראשונה שואלים."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.33/code-1.1.5.33.zip",
+    "sha256": "ff3ee9fe6e647c1a1ab6dbb5a3aadd5fdfa39a85d15de836fcc33b43dcb99fd8",
+    "signature": "5PdYt2gbHYvqPYFsBz5Y6hB0SPnxnu/fzXfArAZGdr2nkvSZfBY2alDTsQN9PLRtHSMveSJnmY0CZUThwV4IDg==",
+    "notes": "תיקון תקלה בהורדות: כשיוטיוב מסרב, התוכנה מנסה שוב לבד בכמה דרכים."
   },
   "ui": {
     "version": "1.1.5.24",
