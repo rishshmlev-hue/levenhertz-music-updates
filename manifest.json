@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.34",
+    "version": "1.1.5.35",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.34/code-1.1.5.34.zip",
-    "sha256": "d5fcbfe7de44faf07a8d22ca9b9aa9778f174bc06c725bae6b77f1a757e0d877",
-    "signature": "+FS3+QyqcLWoaFOER/1j/9Rv9Nc9s2sXG8DDvxwMiiPhLL+M76TBsIHQ99oERvTw1BA86QZ8A1C/15iuivRkCA==",
-    "notes": "זיהוי טוב יותר של הופעות וקאברים, תזמון מילים מדויק יותר, תיקון הדבקת כמה קישורים (קישור שבור כבר לא מפיל את כל הרשימה), ובלי שורות שיחה או כתוביות מקולקלות בתוך המילים."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.35/code-1.1.5.35.zip",
+    "sha256": "f89e08c0656b3ec16f614eb0a6cbd3d922526da06fb23f56fb7521baed798992",
+    "signature": "dGfCgB3HaXaaT/2CUIw2w7T2+GtRtlvfQAtaIik4JD8jz/Yx4kgQ0ox3A03UJ2JDJTMXRc3yYyvzLC5G6sHnAg==",
+    "notes": "תמונות הפרופיל של הערוצים נשמרות במחשב ולא נעלמות; הגנה על ההגדרות והערוצים מכיבוי פתאומי."
   },
   "ui": {
     "version": "1.1.5.24",
