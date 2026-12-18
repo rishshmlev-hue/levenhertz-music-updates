@@ -16,10 +16,10 @@
     "notes": "סנכרון הכונן: שמות זמר - שיר, בלי העתקות כפולות, ניקוי עותקים ישנים ושינוי שמות באישור. ניקוי תיקיית השירים בדיסק."
   },
   "ui": {
-    "version": "1.1.5.24",
+    "version": "1.1.5.25",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.24/ui-1.1.5.24.zip",
-    "sha256": "dc8ea85fd88045da29ba9a4e6f96b81ddbb3173d982b32a8abca20c9446b2aa5",
-    "signature": "B/2CIz8RNABkL1K+00Iuom4Dv/PfskCYDZywa4T5XwUBT1H5qxCpGrxrLmY7Ilp/5PmAU2WHQJQnoXLa6U+1DA=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.25/ui-1.1.5.25.zip",
+    "sha256": "5fcadc3986ac8245528289de45d9eee9ab4be9489b95c55ee6604e1d881bdba4",
+    "signature": "6rjgRYKv6CcPbxXUTcl61I6qYj8TfBjezklxpZUzy3bgghTDky8MuYqexmjL6EDvO6to+FgckCyCrCswpbCUCw=="
   }
 }
