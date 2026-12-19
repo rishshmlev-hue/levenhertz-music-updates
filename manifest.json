@@ -16,10 +16,10 @@
     "notes": "מניעת שירים כפולים, חיפוש במחשב בלי עותקים ובלי מה שדילגתם עליו, כפתור להדלקת הבלוטוס, והצגת שירים שמחוץ לתיקיית השירים בסידור לפי זמרים."
   },
   "ui": {
-    "version": "1.1.5.25",
+    "version": "1.1.5.26",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.25/ui-1.1.5.25.zip",
-    "sha256": "5fcadc3986ac8245528289de45d9eee9ab4be9489b95c55ee6604e1d881bdba4",
-    "signature": "6rjgRYKv6CcPbxXUTcl61I6qYj8TfBjezklxpZUzy3bgghTDky8MuYqexmjL6EDvO6to+FgckCyCrCswpbCUCw=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.26/ui-1.1.5.26.zip",
+    "sha256": "86a0d0795edb15e28e4245a8b891d660a16b29a52b86668e076b7ae0f16af4cb",
+    "signature": "MHIj4ZxXUhrKDysoWuRjbk7p8VncXoyrViLA2MWqK4plBcW2mrQXg+9+ECHiraNbWkJjCz+euQiePJnqko8EDA=="
   }
 }
