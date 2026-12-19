@@ -8,12 +8,12 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.36",
+    "version": "1.1.5.37",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.36/code-1.1.5.36.zip",
-    "sha256": "52489fefccac30d441cdf91d251621f145b793fb3200054a2dea65acaca12cda",
-    "signature": "LozA9KZWS5E2AZI8pKU5mXFD3YujshKEj8/fFOl1VZwwgu1K0RPTfzAc53MkvCFseshFgGfFvcY7W9yz79zGDg==",
-    "notes": "סנכרון הכונן: שמות זמר - שיר, בלי העתקות כפולות, ניקוי עותקים ישנים ושינוי שמות באישור. ניקוי תיקיית השירים בדיסק."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.37/code-1.1.5.37.zip",
+    "sha256": "3c7484b2b4c284c0d12a6447375e8025359bce27a1c30490be269f48e76c90cb",
+    "signature": "a50GrxRC3JZevHtCjtX3iil7/uugO769OrwMyqQhCgzjlT7UGYWWcG1NUdqEvP89lbRO8xjplhoO0iUnOogAAg==",
+    "notes": "מניעת שירים כפולים, חיפוש במחשב בלי עותקים ובלי מה שדילגתם עליו, כפתור להדלקת הבלוטוס, והצגת שירים שמחוץ לתיקיית השירים בסידור לפי זמרים."
   },
   "ui": {
     "version": "1.1.5.25",
