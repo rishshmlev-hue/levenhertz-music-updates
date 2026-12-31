@@ -8,18 +8,18 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.37",
+    "version": "1.1.5.38",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.37/code-1.1.5.37.zip",
-    "sha256": "3c7484b2b4c284c0d12a6447375e8025359bce27a1c30490be269f48e76c90cb",
-    "signature": "a50GrxRC3JZevHtCjtX3iil7/uugO769OrwMyqQhCgzjlT7UGYWWcG1NUdqEvP89lbRO8xjplhoO0iUnOogAAg==",
-    "notes": "מניעת שירים כפולים, חיפוש במחשב בלי עותקים ובלי מה שדילגתם עליו, כפתור להדלקת הבלוטוס, והצגת שירים שמחוץ לתיקיית השירים בסידור לפי זמרים."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.38/code-1.1.5.38.zip",
+    "sha256": "7cea573042bfbd6fb1eb08efb71e30e6bc3e95b9c3252970d5fb260d0b7131f2",
+    "signature": "W/bYlUphn0dw7plPCEU85NWfyX38crEWfVhba9p7cd2826py+LSitMovj5AOOo2z2ONATk4d78PuIEU3yeC5Cg==",
+    "notes": "תיקוני אבטחה: שחזור מגיבוי, תמונות של שירים, גרירה לחלון, וניחוש של קוד הנעילה."
   },
   "ui": {
-    "version": "1.1.5.26",
+    "version": "1.1.5.27",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.26/ui-1.1.5.26.zip",
-    "sha256": "86a0d0795edb15e28e4245a8b891d660a16b29a52b86668e076b7ae0f16af4cb",
-    "signature": "MHIj4ZxXUhrKDysoWuRjbk7p8VncXoyrViLA2MWqK4plBcW2mrQXg+9+ECHiraNbWkJjCz+euQiePJnqko8EDA=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.27/ui-1.1.5.27.zip",
+    "sha256": "580772b32a0c347bf9594dafb84b376b023e138e2374c8baaa4032b190c51119",
+    "signature": "KsgZf1tFqZ1MC+psYGjubEr+pbgQfs6+nj4MVp2h+DTL2L4cNRdSphuORWTI0EV+UjsHIt+AqJJRxoFy17GSDw=="
   }
 }
