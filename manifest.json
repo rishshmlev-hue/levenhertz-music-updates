@@ -8,18 +8,18 @@
   "signature2": "ScXsPin45PjBd475e9X/LIOVna8WRoT+HRSMpH7X9J0np9gyZwdwjzkm9glaVjGqnBX8ehfSIfGw9PFsxD4GBg==",
   "notes": "גרסה 1.1.5: חיפוש שעובד גם עם סינון, תצוגה מקדימה והורדה שמתקנות את עצמן, הורדה ל-3GP, מסך חיפוש מסודר, בדיקת חיבור מלאה, אימות מייל, שיחה עם המנהל, מסכים בעיצוב חדש, מילים ותמונות מדויקות יותר, וידאו בתוך התוכנה, הורדה מהירה יותר, תיקיות והמרה וגיבוי בענן",
   "code": {
-    "version": "1.1.5.38",
+    "version": "1.1.5.39",
     "base": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.38/code-1.1.5.38.zip",
-    "sha256": "7cea573042bfbd6fb1eb08efb71e30e6bc3e95b9c3252970d5fb260d0b7131f2",
-    "signature": "W/bYlUphn0dw7plPCEU85NWfyX38crEWfVhba9p7cd2826py+LSitMovj5AOOo2z2ONATk4d78PuIEU3yeC5Cg==",
-    "notes": "תיקוני אבטחה: שחזור מגיבוי, תמונות של שירים, גרירה לחלון, וניחוש של קוד הנעילה."
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/code-1.1.5.39/code-1.1.5.39.zip",
+    "sha256": "9530af8b22c442cedcda96ab6eb12a223e1fca42737a1caae930f8e4e3c81d5d",
+    "signature": "gE3zgO0cxVJHgx0OfRFAWi/3wEbISWsM8A7OYC+yz1mAwVO23HJPxXBw4t4lvys1fDnEUlrqrLXxD5dqysfeDw==",
+    "notes": "תוקנו: הורדה שנתקעת, שמות שירים שנחתכים ותמונות של שירים מהחנות. ועוד שיפורים קטנים, ואפשרות למחוק את החשבון."
   },
   "ui": {
-    "version": "1.1.5.27",
+    "version": "1.1.5.28",
     "min_app": "1.1.5",
-    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.27/ui-1.1.5.27.zip",
-    "sha256": "580772b32a0c347bf9594dafb84b376b023e138e2374c8baaa4032b190c51119",
-    "signature": "KsgZf1tFqZ1MC+psYGjubEr+pbgQfs6+nj4MVp2h+DTL2L4cNRdSphuORWTI0EV+UjsHIt+AqJJRxoFy17GSDw=="
+    "url": "https://github.com/rishshmlev-hue/levenhertz-music-updates/releases/download/ui-1.1.5.28/ui-1.1.5.28.zip",
+    "sha256": "c768ac3be4daf1dcd7f2ab57feecf0f34831bc12cd9c2a0cfd4ec29b40673ee4",
+    "signature": "9DjGI7bN79mgTueoRxUlAf+SWBzDlk+KB1cVVVctRdpq0/nZj7sRBzWp7YDf7n27H2FsNLXcTUBC06TRnmTWDg=="
   }
 }
